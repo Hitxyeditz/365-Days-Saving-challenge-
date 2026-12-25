@@ -1,0 +1,6 @@
+{
+  "name": "365 Money Challenge",
+  "description": "Offline dark-mode 365-day money-saving challenge app to flexibly save ₹1 to ₹365 toward ₹66,795 with Room persistence, history tracking, reminders, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

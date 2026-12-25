@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">365 Money Challenge</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_challenge">Challenge</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Daily Saving Reminders</string>
+    <string name="notification_channel_description">Reminders to pick a number and save toward your ₹66,795 goal</string>
+    <string name="notification_title">Time for today\'s 365 Money Challenge</string>
+    <string name="notification_body_format">You\'ve saved %1$s (%2$d/365). Pick any available number to keep growing!</string>
+    <string name="notification_body_complete">Congratulations! You completed all 365 numbers and saved ₹66,795.</string>
+    <string name="notification_test_title">Reminder preview</string>
+    <string name="notification_test_body">Daily reminders are working! Current progress: %1$s (%2$d/365 saved).</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">365 Money Challenge icon</string>
+    <string name="cd_trophy_badge">365 day completion trophy badge</string>
+    <string name="cd_search_clear">Clear search</string>
+    <string name="cd_delete_transaction">Undo and delete saving</string>
+    <string name="cd_random_pick">Pick random available amount</string>
+    <string name="cd_pick_date">Choose saving date</string>
+    <string name="cd_pick_time">Choose reminder time</string>
+    <string name="cd_sort_order">Change sort order</string>
+</resources>
